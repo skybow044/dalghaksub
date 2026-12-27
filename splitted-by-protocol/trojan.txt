@@ -1,8 +1,7 @@
-trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?security=tls&headerType=&type=tcp&sni=193.123.160.109#%F0%9F%A4%A1-275
-trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#%F0%9F%92%A5-277
-trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp&security=tls&headerType=none&sni=glad-mallard.otter826.click&insecure=1&allowInsecure=1#%F0%9F%8F%8E%EF%B8%8F-565
-trojan://e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%A4%A1-600
-trojan://e0e09a65-9868-43de-9265-0af95e8b4dd8@trj.thugiping.com:443?security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=grmtrj.thugiping.com#%F0%9F%A4%B9%E2%80%8D%E2%99%82%EF%B8%8F-606
-trojan://humanity@104.18.32.47:443?security=tls&sni=www.multiplydose.com&type=ws&host=www.multiplydose.com&path=%2Fassignment#%F0%9F%8E%A2-627
-trojan://e1cb7ebf88a4b935a9ccc5378660ecc2@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#%F0%9F%9A%80-629
-trojan://bb611501dbb9aea577fd803fe11e945d@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#%F0%9F%8F%86-631
+trojan://nodes-d18a284b@node-nl-1.v2sv.top:8443?security=tls&headerType=none&type=tcp&sni=node-nl-1.v2sv.top#%E2%9A%A1-91
+trojan://nodes-d18a284b@node-de-1.v2sv.top:2083?security=tls&headerType=none&type=tcp&sni=node-de-1.v2sv.top#%F0%9F%94%8B-92
+trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?security=tls&headerType=&type=tcp&sni=193.123.160.109#%F0%9F%A4%A1-468
+trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#%F0%9F%92%A5-470
+trojan://humanity@104.18.32.47:443?security=tls&sni=www.multiplydose.com&type=ws&host=www.multiplydose.com&path=%2Fassignment#%F0%9F%8E%A2-533
+trojan://e1cb7ebf88a4b935a9ccc5378660ecc2@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#%F0%9F%9A%80-535
+trojan://bb611501dbb9aea577fd803fe11e945d@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#%F0%9F%8F%86-537
