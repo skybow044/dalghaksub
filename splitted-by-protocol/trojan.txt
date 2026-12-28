@@ -1,9 +1,7 @@
-trojan://mitivpn@mitivpn-2.miti.lifestyle:443?type=ws&security=tls&path=%2Fmitivpn%3F&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http%2F1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#%F0%9F%8C%AA%EF%B8%8F-106
-trojan://mitivpn@mitivpn.miti.lifestyle:443?type=ws&security=tls&path=%2Fmitivpn%3F&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http%2F1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#%F0%9F%8E%8A-107
-trojan://xvwgZ8BFEJd4Cc%2Fhx5hatRpJhalFbeAfUgRX9nDK0GQ%3D@vip.zetru.nl:2083?fp=chrome&pbk=uJre5cjAFqVZqtp0c9LO7XWGhCPr1UJKOT2NZTJSRjU&security=reality&sid=c389155b&sni=www.cloudflare.com&spx=%2F81cd3c378effdce&type=tcp#%F0%9F%8E%AF-116
-trojan://m%69t%69vpn@208.103.161.248:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=%2Fmitivpn%3F&security=tls&alpn=http%2F1.1&insecure=0&host=sh%61h.m%69t%69.l%69f%65Styl%65.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#%F0%9F%94%A5-129
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&sni=43.200.1.210#%F0%9F%94%A5-149
-trojan://nodes-d18a284b@node-nl-1.v2sv.top:8443?security=tls&headerType=none&type=tcp&sni=node-nl-1.v2sv.top#%E2%9A%A1-224
-trojan://nodes-d18a284b@node-de-1.v2sv.top:2083?security=tls&headerType=none&type=tcp&sni=node-de-1.v2sv.top#%F0%9F%94%8B-225
-trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?security=tls&headerType=&type=tcp&sni=193.123.160.109#%F0%9F%A4%A1-602
-trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#%F0%9F%92%A5-604
+trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&sni=43.200.1.210#%F0%9F%94%A5-19
+trojan://mitivpn@mitivpn-2.miti.lifestyle:443?type=ws&security=tls&path=%2Fmitivpn%3F&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http%2F1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#%F0%9F%8C%AA%EF%B8%8F-273
+trojan://mitivpn@mitivpn.miti.lifestyle:443?type=ws&security=tls&path=%2Fmitivpn%3F&host=shah.miti.lifeStyle.&sni=shah.miti.lifeStyle&alpn=http%2F1.1&fp=chrome&pinSHA256=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4#%F0%9F%8E%8A-274
+trojan://xvwgZ8BFEJd4Cc%2Fhx5hatRpJhalFbeAfUgRX9nDK0GQ%3D@vip.zetru.nl:2083?fp=chrome&pbk=uJre5cjAFqVZqtp0c9LO7XWGhCPr1UJKOT2NZTJSRjU&security=reality&sid=c389155b&sni=www.cloudflare.com&spx=%2F81cd3c378effdce&type=tcp#%F0%9F%8E%AF-283
+trojan://m%69t%69vpn@208.103.161.248:443?pcs=269860ac87ec93b0940ffdda080a568911f4af517b1967e5535a4355f558f4c4&path=%2Fmitivpn%3F&security=tls&alpn=http%2F1.1&insecure=0&host=sh%61h.m%69t%69.l%69f%65Styl%65.&fp=chrome&type=ws&allowInsecure=0&sni=shah.miti.lifeStyle#%F0%9F%94%A5-296
+trojan://nodes-d18a284b@node-nl-1.v2sv.top:8443?security=tls&headerType=none&type=tcp&sni=node-nl-1.v2sv.top#%E2%9A%A1-391
+trojan://nodes-d18a284b@node-de-1.v2sv.top:2083?security=tls&headerType=none&type=tcp&sni=node-de-1.v2sv.top#%F0%9F%94%8B-392
